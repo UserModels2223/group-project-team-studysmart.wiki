@@ -1,1 +1,1 @@
-_Isabelle Tilleman, Hila Schwartz, Subhaditya Mukherjee, Juliette Bruin_
+_Written by Team StudySmart: Isabelle Tilleman, Hila Schwartz, Subhaditya Mukherjee, Juliette Bruin_
