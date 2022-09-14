@@ -6,7 +6,7 @@ The way we would like to do this, is by presenting users with the word they need
 An example of this would be as follows: 
 
 _Prompt:_ Wij **kopen** een huis \
-_Correct answer:_ to buy 
+_Correct answer:_ to buy OR buy OR buying
 
 # Additional improvements
 
