@@ -8,6 +8,8 @@ An example of this would be as follows:
 _Prompt:_ Wij **kopen** een huis \
 _Correct answer:_ to buy OR buy OR buying
 
+This idea is based on research by van den Broek et al. (2018), which showed that presenting novel words in context during the initial learning phase, and then reducing context later on improves long-term word retention. Next to that, Li (1988) found that learning words in context improves understanding of the word. 
+
 ## Possible extension
 A possible extension to our idea is to switch between multiple contexts. This is something we will not implement immediately, since we want the basic system to work first. If we do have time to extend our system, we want to implement it as follows: 
 Once a user gets a word correct consistently, out of context, the system will attempt to "trick" the user by presenting the word in a new context. The goal of this would be to check whether a user knows the word well enough to also recognize it in a different context than the one it was initially presented in. 
@@ -29,3 +31,7 @@ To create a more motivating learning environment, we want to add some small gami
 ## 3 UI Improvements
 We also want to make some general UI improvements that have been shown to improve learning, such as using a dyslexia friendly font and a sufficiently large font size. 
 
+# References 
+van den Broek, G. S., Takashima, A., Segers, E., & Verhoeven, L. (2018). Contextual richness and word learning: Context enhances comprehension but retrieval enhances retention. Language learning, 68(2), 546-585.
+
+Li, X. (1988). Effects of contextual cues on inferring and remembering meanings of new words. Applied linguistics, 9(4), 402-413.
