@@ -2,7 +2,7 @@
 We want to test the experiment on at least 5 international students who have some sort of experience with learning Dutch. Their Dutch level should not be too high, this will allow them to get some information from the context without it also meaning that they already know the word. We realize that this would be difficult to find for a larger-scale experiment. For the scale of our experiment, we expect to find a sufficient number of participants that meet the requirements. 
 
 # Stimuli  
-To test whether the improvements we made to the SlimStampen system have an effect on word retrieval, we want to do a between participant study. For each condition, we will vary whether words are presented in a sentence, and how many sentences are available. The independent variables in this study are accuracy and response time. The dependent variable is number of contexts available. 
+To test whether the improvements we made to the SlimStampen system have an effect on word retrieval, we want to do a within-participant study. For each condition, we will vary whether words are presented in a sentence, and how many sentences are available. The independent variables in this study are accuracy and response time. The dependent variable is number of contexts available. 
 
 We are planning to have two conditions: 
 1. Baseline condition: In this condition, participants are only shown words without context
