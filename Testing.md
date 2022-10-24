@@ -18,7 +18,7 @@ The experiment consists of different components:
 - Questionnaire: This will ask the participants for some basic info: age, their native language, and their previous experience with learning Dutch. 
 - Level Evaluation: Participants will be shown 20 Dutch words and will be asked to translate them to English. We can use this data to compare the Dutch level of each participant, in case we see some weird results.
 - Training: Participants will try to learn new Dutch words using our adapted SlimStampen system. This is where the conditions come into play. This segment lasts either 150 trials or until they have seen all words.
-- Distractor: A small dot-counting task that functions as a distractor task. Participants need to do this 10 times between training and testing.
+- Distractor: A small dot-counting task that functions as a distractor task. Participants need to do this 10 times between training and testing. The number of blue dots that are shown is between 10 and 20. 
 <img src="https://user-images.githubusercontent.com/48759720/197526321-9c764813-4f9d-419d-8891-eed4299be607.png" height="200">
 
 - Test: Participants will be tested on the words learned during training using a simple translation task. In this test, they are only presented with words that they saw during training. They immediately receive feedback on how they did. 
