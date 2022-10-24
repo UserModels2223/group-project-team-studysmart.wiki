@@ -21,6 +21,9 @@ The UI was updated for a cleaner look and feel, as well as to improve readabilit
 ## 2 Gamification 
 We have decided to add a few small gamification elements. One of those is that through the use of colors (green/red). Another is displaying a score which shows how many answers you got correct out of the total number of trials you have done so far. 
 
+## 3 Multiple translations 
+For some of the words, we added multiple correct answers. This means that multiple different answers can be counted as correct. This is especially useful for verbs, since there are different ways to translate those which do not really change the meaning of the words. An example of this is the word _vergeten_, which can be translated to _forget_, _to forget_, and _forgot_. Out-of-context, all three of these meanings make sense. Having multiple options be marked as correct also helped with gathering context sentences, since you are not as restricted to one specific use of the word. 
+
 # References 
 van den Broek, G. S., Takashima, A., Segers, E., & Verhoeven, L. (2018). Contextual richness and word learning: Context enhances comprehension but retrieval enhances retention. Language learning, 68(2), 546-585.
 
