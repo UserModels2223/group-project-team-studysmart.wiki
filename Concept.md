@@ -10,26 +10,16 @@ _Correct answer:_ to buy OR buy OR buying
 
 This idea is based on research by van den Broek et al. (2018), which showed that presenting novel words in context during the initial learning phase, and then reducing context later on improves long-term word retention. Next to that, Li (1988) found that learning words in context improves understanding of the word. 
 
-## Possible extension
-A possible extension to our idea is to switch between multiple contexts. This is something we will not implement immediately, since we want the basic system to work first. If we do have time to extend our system, we want to implement it as follows: 
-Once a user gets a word correct consistently, out of context, the system will attempt to "trick" the user by presenting the word in a new context. The goal of this would be to check whether a user knows the word well enough to also recognize it in a different context than the one it was initially presented in. 
+Based on previous feedback, we have decided to have two contexts for each word. If a user gets a word wrong consistently, they will be shown a different context. This is based on the idea that they perhaps do not understand the first context they were provided with, and that perhaps the second context will provide them with the information they need to get the word correct. Unlike previously stated, this addition will not be tested in a separate condition. The only conditions we will test are no contexts at all and two contexts.  
 
-If we end up adding this extension, it will be tested in a separate condition. This is part of the reason why we will not add this extension unless we are absolutely sure we can make and test our original idea. 
+# Additional improvements 
+We added a few things to the system of which we will not test the effects: 
 
-# Additional improvements
-
-On top of our main idea, of which we also want to test the effects on learning, we also came up with additional improvements. We will not test the effects of these improvements on learning, but we do want to implement them to improve the user experience. 
-
-## 1 Presentation order
-We want to personalize the word order based on mistakes that are often made by the user.
-
-If a user makes a mistake, we want the next words shown to the user to be semantically similar to the word for which the user made a mistake. 
+## 1 UI Improvements
+The UI was updated for a cleaner look and feel, as well as to improve readability for dyslexic participants. 
 
 ## 2 Gamification 
-To create a more motivating learning environment, we want to add some small gamification elements, such as badges and points. 
-
-## 3 UI Improvements
-We also want to make some general UI improvements that have been shown to improve learning, such as using a dyslexia friendly font and a sufficiently large font size. 
+We have decided to add a few small gamification elements. One of those is that through the use of colors (green/red).
 
 # References 
 van den Broek, G. S., Takashima, A., Segers, E., & Verhoeven, L. (2018). Contextual richness and word learning: Context enhances comprehension but retrieval enhances retention. Language learning, 68(2), 546-585.
