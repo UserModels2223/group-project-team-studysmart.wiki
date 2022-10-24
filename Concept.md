@@ -19,7 +19,7 @@ We added a few things to the system of which we will not test the effects:
 The UI was updated for a cleaner look and feel, as well as to improve readability for dyslexic participants. 
 
 ## 2 Gamification 
-We have decided to add a few small gamification elements. One of those is that through the use of colors (green/red).
+We have decided to add a few small gamification elements. One of those is that through the use of colors (green/red). Another is displaying a score which shows how many answers you got correct out of the total number of trials you have done so far. 
 
 # References 
 van den Broek, G. S., Takashima, A., Segers, E., & Verhoeven, L. (2018). Contextual richness and word learning: Context enhances comprehension but retrieval enhances retention. Language learning, 68(2), 546-585.
