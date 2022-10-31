@@ -1,4 +1,4 @@
-# Word order 
+
 Similarly to the set-up of slimstampen, we let the system decide which words to show and how based on rate of forgetting. What we changed is that we have different thresholds for when it shows the context, which context it shows, and when it shows just the word. 
 
 The **alpha** parameter signifies the learning rate. It starts at **0.3**. When the learner responds incorrectly and/or relatively slowly, the system learns that the word is more difficult for them. Thus, the paramter value increase. The value decreases as the learner gets better. Below the value of **0.29**, the learner is presented with a word instead of a sentence. That is because we assume that the sentence is longer helpful for them, and they are ready for the next stage: the difficult word-only condition. 
